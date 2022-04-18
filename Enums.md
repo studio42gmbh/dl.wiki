@@ -13,7 +13,7 @@ ENUM name @annotation*
 ```
 
 
-#### Examples
+# Examples
 
 ```
 extern enum de.myapp.Status;
