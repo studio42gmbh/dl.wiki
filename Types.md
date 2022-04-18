@@ -1,3 +1,5 @@
+# Overview
+
 Types allow to define the allowed entities in your domain dialect. They provide a flexible hierarchical system.
 Type names have to be unique. Simple types represent a data type like String, UUID, .... Complex types represent class/struct-like data.
 Types can easily be extended (See https://github.com/studio42gmbh/dl/tree/master/src/main/java/de/s42/dl/types)
@@ -16,7 +18,7 @@ EXTERN TYPE name;
 ```
 
 
-#### Examples
+# Examples
 
 ```
 extern type de.s42.dl.types.ObjectDLType; 
