@@ -10,6 +10,12 @@ The Data Language provides a new state "loadTime" in your application life cycle
 This allows you to easily make sure that just validated and consistent data enters your application.
 The possibilities range much further than any JSON schema can provide.
 
+All entities types, annotations, enums, pragmas and instances are extensible.
+
+You can find the complete ANTLR grammar here: 
+https://github.com/studio42gmbh/dl/tree/master/src/main/antlr4/de/s42/dl/parser
+
+
 
 
 
