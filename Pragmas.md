@@ -73,7 +73,7 @@ public class MyPragma extends AbstractDLPragma
 The following implementations are part of the core library.
 
 
-## basePath(basePath)
+## basePath
 
 Allows to set the current base path of the core relative to the working directory.
 
@@ -91,7 +91,7 @@ pragma basePath("../data");
 ```
 
 
-## definePragma(pragmaImplementationClass)
+## definePragma
 
 Allows to map another pragma into the core.
 
@@ -105,7 +105,7 @@ pragma definePragma(pragmaImplementationClass);
 ### Example
 
 ```
-pragma basePath(my.app.MyPragma);
+pragma definePragma(my.app.MyPragma);
 ```
 
 
