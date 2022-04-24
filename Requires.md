@@ -10,6 +10,17 @@ REQUIRE moduleId;
 REQUIRE "path/moduleId";
 ```
 
+Here is excerpt of the [parser definition](https://github.com/studio42gmbh/dl/blob/master/src/main/antlr4/de/s42/dl/parser/DLParser.g4) in [ANTLR4 grammar](https://github.com/antlr/antlr4/blob/master/doc/index.md):
+```antlr
+require : 
+	KEYWORD_REQUIRE 
+	requireModule 
+	SEMI_COLON ;
+
+requireModule : symbolOrString ;
+```
+
+
 
 # Examples
 
