@@ -72,6 +72,12 @@ Pragmas allow you to set system properties like i.e. if you are allowed to defin
 [Read More](https://github.com/studio42gmbh/dl/wiki/Pragmas)
 
 
+## Comments
+
+DL provides single line (//) and multiline comments (/* ... */)
+
+[Read More](https://github.com/studio42gmbh/dl/wiki/Comments)
+
 
 
 
