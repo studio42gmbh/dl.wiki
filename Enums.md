@@ -12,6 +12,20 @@ ENUM name @annotation*
 }
 ```
 
+Here is excerpt of the [parser definition](https://github.com/studio42gmbh/dl/blob/master/src/main/antlr4/de/s42/dl/parser/DLParser.g4) in [ANTLR4 grammar](https://github.com/antlr/antlr4/blob/master/doc/index.md):
+```antlr
+enumDefinition : 
+	KEYWORD_EXTERN? 
+	KEYWORD_ENUM 
+	enumName
+	annotation* 
+	( enumBody | SEMI_COLON ) ;
+
+enumName : identifier;
+enumBody : SCOPE_OPEN enumValueDefinition ( COMMA enumValueDefinition )* COMMA? SCOPE_CLOSE ;
+enumValueDefinition : symbolOrString ;
+```
+
 
 # Examples
 
