@@ -15,6 +15,30 @@ type name? @annotation* {
 }
 ```
 
+Here is excerpt of the [parser definition](https://github.com/studio42gmbh/dl/blob/master/src/main/antlr4/de/s42/dl/parser/DLParser.g4) in [ANTLR4 grammar](https://github.com/antlr/antlr4/blob/master/doc/index.md):
+```antlr
+instanceDefinition : 
+	instanceType instanceName?
+	annotation* 
+	( instanceBody | SEMI_COLON ) ;
+
+instanceType : typeIdentifier ;
+instanceName : identifier ;
+instanceBody : SCOPE_OPEN ( attributeAssignment | instanceDefinition | require )* SCOPE_CLOSE ;
+
+
+attributeAssignment : 
+	( ( attributeType attributeName ) | attributeName )
+	COLON attributeAssignable ( COMMA attributeAssignable )* COMMA? 
+	SEMI_COLON ;
+
+attributeType : typeIdentifier genericParameters? ;
+attributeName : identifier ;
+attributeAssignable : instanceDefinition | STRING_LITERAL | FLOAT_LITERAL | INTEGER_LITERAL | BOOLEAN_LITERAL | SYMBOL | REF | expression ;
+```
+
+Further information on expressions in assignments you [find here](https://github.com/studio42gmbh/dl/wiki/Expressions).
+
 
 # Examples
 
