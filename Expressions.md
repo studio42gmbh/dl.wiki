@@ -1,6 +1,6 @@
 In attribute assignments you can use expressions like 3 + 4 etc. You can concatenate strings, do boolean and numeric terms.
 
-Here is the parser definition in [ANTLR grammar](https://github.com/antlr/antlr4/blob/master/doc/index.md) dialect:
+Here is excerpt of the [parser definition](https://github.com/studio42gmbh/dl/blob/master/src/main/antlr4/de/s42/dl/parser/DLParser.g4) in [ANTLR4 grammar](https://github.com/antlr/antlr4/blob/master/doc/index.md):
 ```antlr
 expression : 
 	PARENTHESES_OPEN expression PARENTHESES_CLOSE
