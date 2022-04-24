@@ -15,6 +15,7 @@ All entities types, annotations, enums, pragmas and instances are extensible.
 You can find the complete ANTLR grammar here: 
 https://github.com/studio42gmbh/dl/tree/master/src/main/antlr4/de/s42/dl/parser
 
+
 ## Instances
 
 Instances are your data.
@@ -41,6 +42,13 @@ Enums allow to define enumerations (list of defined values).
 Annotations allow you to give constraints to your types, attributes and instances.
 
 [Read More](https://github.com/studio42gmbh/dl/wiki/Annotations)
+
+
+## Expressions
+
+Expressions allow you to assign complex terms like 5 * ( 8 - 4 ) to your attributes.
+
+[Read More](https://github.com/studio42gmbh/dl/wiki/Expressions)
 
 
 ## Aliases
