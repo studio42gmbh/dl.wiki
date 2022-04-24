@@ -9,6 +9,17 @@ The default parser just executes pragmas if it is allowed to execute pragmas in 
 PRAGMA name ( (parameter (, parameter )* ) )?;
 ```
 
+Here is excerpt of the [parser definition](https://github.com/studio42gmbh/dl/blob/master/src/main/antlr4/de/s42/dl/parser/DLParser.g4) in [ANTLR4 grammar](https://github.com/antlr/antlr4/blob/master/doc/index.md):
+```antlr
+pragma : 
+	KEYWORD_PRAGMA 
+	pragmaName
+	staticParameters? 
+	SEMI_COLON ;
+
+pragmaName : identifier ;
+```
+
 
 # Examples
 
