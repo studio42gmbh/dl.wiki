@@ -1,0 +1,1 @@
+Copyright Studio 42 GmbH 2022.
