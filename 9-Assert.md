@@ -1,0 +1,1 @@
+The assert keyword allows to assert if a certain expression is true before continuing the parsing
